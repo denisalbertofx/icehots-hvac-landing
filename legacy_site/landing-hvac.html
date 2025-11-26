@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency AC Repair in Miami | Ice Hot’s HVAC</title>
+    <meta name="description"
+        content="AC Broken in Miami? 24/7 Emergency Technicians from Ice Hot’s HVAC at Your Door in 60 Minutes. Fast, reliable service. Call now!">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="headline">AC Broken in Miami? 24/7 Emergency Technicians from Ice Hot’s HVAC at Your Door in
+                    60 Minutes.</h1>
+                <p class="sub-headline">Fast, reliable service from Ice Hot’s HVAC. Over 500 satisfied customers in
+                    Miami-Dade.</p>
+
+                <button class="btn-primary cta-button" onclick="openPopup()">GET HELP NOW</button>
+
+                <div class="trust-bar">
+                    <a href="tel:3055550100" class="phone-link">Or call now: (305) 555-0100</a>
+                </div>
+            </div>
+            <!-- Placeholder for Hero Image if needed, or keep text focused as per "scientific anatomy" for speed/clarity -->
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="logos">
+                <div class="logo-placeholder">Yelp</div>
+                <div class="logo-placeholder">Google Reviews</div>
+                <div class="logo-placeholder">HomeAdvisor</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works (PAS) Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Your AC isn’t cooling and the Miami heat is unbearable.</h2>
+            <p class="agitation-text">Every minute without AC makes your home hotter, your family uncomfortable, and
+                increases worry about repair costs. Don't let a broken AC ruin your day.</p>
+
+            <h2 class="section-subtitle">Relax. Ice Hot’s HVAC has you covered in 3 simple steps.</h2>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon">📞</div>
+                    <h3>1. Call us or fill out the form</h3>
+                    <p>Contact us immediately for emergency service.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">🔧</div>
+                    <h3>2. A certified technician arrives in 60 minutes</h3>
+                    <p>We dispatch a pro to your door ASAP.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">❄️</div>
+                    <h3>3. Your home is cool and comfortable again</h3>
+                    <p>Enjoy the comfort of a perfectly working AC.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop-up Form Modal -->
+    <div id="popupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <h2>Request Technical Visit</h2>
+            <form id="leadForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="problem">Problem Description</label>
+                    <textarea id="problem" name="problem" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">REQUEST TECHNICAL VISIT</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

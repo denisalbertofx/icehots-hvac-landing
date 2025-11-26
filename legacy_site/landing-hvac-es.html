@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reparación de Aire Acondicionado de Emergencia en Las Vegas | Ice Hot’s HVAC</title>
+    <meta name="description"
+        content="¿AC Roto en Las Vegas? Técnicos de Emergencia 24/7 de Ice Hot’s HVAC en tu puerta en 60 Minutos. Servicio rápido y confiable. ¡Llama ahora!">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="headline">¿Tu Aire Acondicionado Dejó de Funcionar en Pleno Verano de Las Vegas?</h1>
+                <p class="sub-headline">Servicio de Emergencia 24/7 · Técnicos Certificados en 60 Minutos o Menos · Más
+                    de 500 Reseñas de 5 Estrellas</p>
+
+                <button class="btn-primary cta-button" onclick="openPopup()">OBTENER AYUDA AHORA</button>
+
+                <div class="trust-bar">
+                    <a href="tel:3055550100" class="phone-link">📞 Llama Ahora: (305) 555-0100</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="logos">
+                <img src="C:/Users/denis/.gemini/antigravity/brain/94766454-e3f0-4471-bb30-2ba69d591ca9/yelp_logo_placeholder_1764119468108.png"
+                    alt="Yelp" class="trust-logo">
+                <img src="C:/Users/denis/.gemini/antigravity/brain/94766454-e3f0-4471-bb30-2ba69d591ca9/google_reviews_logo_placeholder_1764119520858.png"
+                    alt="Google Reviews" class="trust-logo">
+                <img src="C:/Users/denis/.gemini/antigravity/brain/94766454-e3f0-4471-bb30-2ba69d591ca9/homeadvisor_logo_placeholder_1764119535163.png"
+                    alt="HomeAdvisor" class="trust-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works (PAS) Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Un AC Roto en Las Vegas No es Solo una Incomodidad. Es una Emergencia Real.</h2>
+            <p class="agitation-text">Cada hora sin aire acondicionado significa otra noche sin dormir, niños
+                irritables, mascotas en peligro y facturas de electricidad más altas por ventiladores que apenas
+                funcionan. En el calor extremo de Las Vegas, un AC roto no puede esperar hasta "mañana" o "la próxima
+                semana". Tu familia merece alivio inmediato.</p>
+
+            <h2 class="section-subtitle">Relájate. Ice Hot’s HVAC te cubre en 3 pasos simples.</h2>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon">📞</div>
+                    <h3>1. Llámanos o llena el formulario</h3>
+                    <p>Habla con un experto real. Describe tu problema y te daremos un tiempo estimado.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">🔧</div>
+                    <h3>2. Un técnico certificado llega en 60 mins</h3>
+                    <p>Un técnico certificado se dirige a tu ubicación con todas las herramientas.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">❄️</div>
+                    <h3>3. Tu casa vuelve a estar fresca</h3>
+                    <p>Diagnosticamos, reparamos y probamos tu sistema. Volverás a tener tu casa fresca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop-up Form Modal -->
+    <div id="popupModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <h2>Solicitar Visita Técnica</h2>
+            <form id="leadForm">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Teléfono</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="problem">Descripción del Problema</label>
+                    <textarea id="problem" name="problem" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary full-width">SOLICITAR VISITA TÉCNICA</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
